@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><path id="top" d="M70,200 a130,130 0 1,1 260,0"/><path id="bot" d="M62,200 a138,138 0 0,0 276,0"/></defs>
+<circle cx="200" cy="200" r="192" fill="#d9a441"/><circle cx="200" cy="200" r="176" fill="#14281d"/><circle cx="200" cy="200" r="168" fill="none" stroke="#d9a441" stroke-width="3" stroke-dasharray="2 8"/>
+<text font-family="Georgia,serif" font-weight="700" font-size="30" letter-spacing="6" fill="#f3ead8"><textPath href="#top" startOffset="50%" text-anchor="middle">WRIGGLEY'S PUB</textPath></text>
+<text font-family="Georgia,serif" font-weight="700" font-size="20" letter-spacing="5" fill="#d9a441"><textPath href="#bot" startOffset="50%" text-anchor="middle">SUN CITY · EST. 2013</textPath></text>
+<g transform="translate(200 215)">
+<path d="M-62 -64h124l-12 150h-100z" fill="#f3ead8" stroke="#d9a441" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-57 -30h114l-9 112h-96z" fill="#e0a43a"/>
+<path d="M-66 -64c0-22 18-30 32-24 8-16 34-16 42-2 12-10 34-6 40 8 14-2 24 8 18 22z" fill="#fff" stroke="#f3ead8" stroke-width="4"/>
+<g fill="#14281d"><path d="M-30 6c-6-22 2-40 14-44l6 18c8-4 18-4 26 0l6-18c12 4 20 22 14 44-4 26-62 26-66 0z"/></g>
+<circle cx="-12" cy="14" r="4" fill="#e0a43a"/><circle cx="12" cy="14" r="4" fill="#e0a43a"/><ellipse cx="0" cy="28" rx="7" ry="5" fill="#e0a43a"/>
+</g></svg>
