@@ -149,3 +149,9 @@ address{font-style:normal;font-size:1.3rem;font-weight:600}
   .site-nav.is-open{display:block}
   .site-nav ul{flex-direction:column;align-items:flex-start;padding:1rem 1.25rem 1.4rem;gap:1rem}
 }
+.card .pizza{width:100%;height:260px;object-fit:cover;border-radius:8px;margin-bottom:1rem}
+.priced li{display:flex;justify-content:space-between;gap:1rem}
+.priced b{font-family:"Alfa Slab One",serif;font-weight:400;color:var(--brass)}
+.menu .note{margin-top:1.2rem}
+.bar{margin-top:1.4rem;border-radius:10px;border:2px solid var(--brass)}
+.store{border-radius:10px;margin-bottom:1.6rem;border:2px solid var(--brass)}

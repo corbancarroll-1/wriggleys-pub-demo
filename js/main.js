@@ -65,7 +65,7 @@
     var format = function (el, v) {
       var d = parseInt(el.dataset.decimals || "0", 10);
       return (el.dataset.prefix || "") +
-        v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }) +
+        v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: !("nogroup" in el.dataset) }) +
         (el.dataset.suffix || "");
     };
     var run = function (el) {
@@ -168,7 +168,7 @@
       var label = el.querySelector("[data-status-text]");
       if (label && text) label.textContent = text;
       el.classList.add(open ? "is-open" : "is-closed");
-      document.querySelectorAll('[data-day="' + day + '"]').forEach(function (row) {
+      document.querySelectorAll('[data-day~="' + day + '"]').forEach(function (row) {
         row.classList.add("is-today"); row.setAttribute("aria-current", "date");
       });
     });

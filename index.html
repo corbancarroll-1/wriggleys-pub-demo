@@ -14,7 +14,7 @@
   <link rel="preload" href="assets/fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"Wriggley's Pub","telephone":"+1-512-943-8064","servesCuisine":["Pizza","American"],"address":{"@type":"PostalAddress","streetAddress":"1530 Sun City Blvd Ste 115","addressLocality":"Georgetown","addressRegion":"TX","postalCode":"78633","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"22:00"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"Wriggley's Pub","telephone":"+1-512-943-8064","servesCuisine":["Pizza","American"],"address":{"@type":"PostalAddress","streetAddress":"1530 Sun City Blvd Ste 115","addressLocality":"Georgetown","addressRegion":"TX","postalCode":"78633","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"21:00"}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,7 +42,7 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div>
-          <a class="status reveal" href="#visit" data-hours='[["10:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"]]'><span class="dot" aria-hidden="true"></span><span data-status-text>Open daily · 11 AM–10 PM, Sun from 10</span></a>
+          <a class="status reveal" href="#visit" data-hours='[["11:00","21:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"],["11:00","22:00"]]'><span class="dot" aria-hidden="true"></span><span data-status-text>Open daily · 11 AM–10 PM, Sun to 9</span></a>
           <h1 id="hero-title" class="display reveal">Sun City's<br><span class="brass">living room,</span><br>with a tap list.</h1>
           <p class="lede reveal">Pizza from the oven, six cold taps, the Mexican martini everyone talks about, and shuffleboard in the back. Bring your neighbors. Bring your dog.</p>
           <div class="actions reveal">
@@ -69,7 +69,7 @@
           <div class="stat reveal"><dt>Years pouring in Sun City</dt><dd><span data-count="13">13</span></dd></div>
           <div class="stat reveal"><dt>House pizzas</dt><dd><span data-count="9">9</span></dd></div>
           <div class="stat reveal"><dt>Beers on tap</dt><dd><span data-count="6">6</span></dd></div>
-          <div class="stat reveal"><dt>Good dog it's named for</dt><dd><span data-count="1">1</span></dd></div>
+          <div class="stat reveal"><dt>Google rating, 546 reviews</dt><dd><span data-count="4.4" data-decimals="1" data-suffix="★">4.4★</span></dd></div>
         </dl>
       </div>
     </section>
@@ -88,7 +88,7 @@
           <li data-day="4"><b>Thu</b><span>New IPA on the rotating tap</span><em>From 4 PM</em></li>
           <li data-day="5"><b>Fri</b><span>Live acoustic music on the patio</span><em>6–9 PM</em></li>
           <li data-day="6"><b>Sat</b><span>College football on every screen</span><em>Kickoff</em></li>
-          <li data-day="0"><b>Sun</b><span>Brunch from 10, pro football after</span><em>10 AM</em></li>
+          <li data-day="0"><b>Sun</b><span>Pro football on every screen</span><em>Noon</em></li>
         </ul>
       </div>
     </section>
@@ -114,23 +114,39 @@
         <div class="section-head">
           <p class="kicker reveal">The menu</p>
           <h2 id="menu-title" class="h2 reveal">Comfort food, done right.</h2>
-          <p class="note reveal">Items from press coverage and reviews; prices not listed yet <span class="guess">confirm menu &amp; prices</span>.</p>
+          <p class="note reveal">Pub classics at pub prices, $10–20 a person.</p>
         </div>
         <div class="menu-grid">
           <div class="card feature reveal">
+            <img class="pizza" src="assets/img/meat-pizza.webp" width="514" height="682" loading="lazy" alt="A thin-crust Meat Lover's pizza loaded with pepperoni, sausage, ham and bacon, one slice already gone">
             <h3>Pizza</h3>
-            <p class="sub">Nine house combinations. The two most ordered:</p>
-            <ul role="list"><li><b>The Wriggley's</b> the house pizza</li><li><b>Meat Lover's</b> for the hungry ones</li><li><b>Build your own</b> pick your toppings</li></ul>
+            <p class="sub">Nine house combinations. The two most ordered: <b>The Wriggley's</b> and <b>Meat Lover's</b>.</p>
           </div>
           <div class="card reveal">
-            <h3>Bar bites</h3>
-            <ul role="list"><li>Loaded nachos</li><li>Grilled hot dogs</li><li>French dip</li><li>Sandwiches</li><li>Salads</li></ul>
+            <h3>Starters</h3>
+            <ul role="list" class="priced">
+              <li><span>Buffalo wings, 6 / 12</span><b>10 / 18</b></li>
+              <li><span>Nachos</span><b>13</b></li>
+              <li><span>Texas flatbread</span><b>14</b></li>
+              <li><span>Quesadilla</span><b>11</b></li>
+              <li><span>Bavarian pretzel &amp; beer cheese</span><b>10</b></li>
+              <li><span>Southwest egg rolls</span><b>10</b></li>
+              <li><span>Chips &amp; queso</span><b>6</b></li>
+            </ul>
           </div>
           <div class="card reveal">
-            <h3>Behind the bar</h3>
-            <ul role="list"><li><b>Mexican martini</b> the famous one</li><li>Margaritas</li><li>Cosmopolitans</li><li>Six taps, rotating IPAs</li></ul>
+            <h3>Salads &amp; dogs</h3>
+            <ul role="list" class="priced">
+              <li><span>Mandarin pecan chicken salad</span><b>14.50</b></li>
+              <li><span>Grilled chicken salad</span><b>12</b></li>
+              <li><span>Taco salad</span><b>10</b></li>
+              <li><span>Bowl of soup</span><b>7</b></li>
+              <li><span>Chicago-style dog</span><b>9</b></li>
+              <li><span>Chili cheese dog</span><b>9</b></li>
+            </ul>
           </div>
         </div>
+        <p class="note reveal">Prices from a customer photo of the menu <span class="guess">confirm current prices</span>. Behind the bar: the famous Mexican martini, margaritas and six taps with rotating IPAs.</p>
       </div>
     </section>
 
@@ -140,6 +156,8 @@
           <p class="kicker reveal">Game room &amp; private parties</p>
           <h2 id="gr-title" class="h2 reveal">Book the back room for your club.</h2>
           <p class="reveal">Shuffleboard, extra seating and room for a crowd. Sun City clubs, birthday dinners and reunions all meet here. Send a request and we'll call you back.</p>
+          <p class="reveal note">Good to know up front: parties of 6 or more get an automatic 20% gratuity.</p>
+          <img class="bar reveal" src="assets/img/bar-taps.webp" width="912" height="682" loading="lazy" alt="The Wriggley's bar: dark wood shelves of bottles, a row of beer taps and big TVs above">
         </div>
         <form class="form reveal" action="#" method="post" novalidate data-form data-success="Thanks! We'll call you to confirm the room. (Demo: nothing was sent.)">
           <div class="row">
@@ -174,6 +192,7 @@
     <section class="visit" id="visit" aria-labelledby="visit-title">
       <div class="wrap visit-grid">
         <div>
+          <img class="store reveal" src="assets/img/storefront.webp" width="912" height="682" loading="lazy" alt="The Wriggley's Pub storefront in Sun City: a limestone arch entry, green awning and the pub name in teal letters">
           <h2 id="visit-title" class="h2 reveal">Pull up a stool.</h2>
           <address class="reveal">1530 Sun City Blvd, Suite 115<br>Georgetown, TX 78633</address>
           <div class="actions reveal">
@@ -182,7 +201,7 @@
           </div>
         </div>
         <table class="hours-table reveal">
-          <caption>Hours <span class="guess">confirm</span></caption>
+          <caption>Hours</caption>
           <tbody>
             <tr data-day="1"><th scope="row">Monday</th><td>11 AM – 10 PM</td></tr>
             <tr data-day="2"><th scope="row">Tuesday</th><td>11 AM – 10 PM</td></tr>
@@ -190,7 +209,7 @@
             <tr data-day="4"><th scope="row">Thursday</th><td>11 AM – 10 PM</td></tr>
             <tr data-day="5"><th scope="row">Friday</th><td>11 AM – 10 PM</td></tr>
             <tr data-day="6"><th scope="row">Saturday</th><td>11 AM – 10 PM</td></tr>
-            <tr data-day="0"><th scope="row">Sunday</th><td>10 AM – 10 PM</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>11 AM – 9 PM</td></tr>
           </tbody>
         </table>
       </div>
@@ -200,7 +219,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p><b>Wriggley's Pub</b> · 1530 Sun City Blvd Ste 115, Georgetown TX · <a href="tel:+15129438064">(512) 943-8064</a></p>
-      <p class="small">Please drink responsibly. Badge illustration made for this demo. © <span data-year>2026</span></p>
+      <p class="small">Please drink responsibly. Photos from the public Google listing, for this demo only. Badge illustration made for this demo. © <span data-year>2026</span></p>
     </div>
   </footer>
 </body>
